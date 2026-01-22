@@ -1,0 +1,29 @@
+2026-01-22 19:18:36 UTC
+Windows-11-10.0.22621-SP0
+Ren'Py 8.5.2.26010301
+
+Early init took 58 ms
+Loading error handling took 185 ms
+Loading script took 1349 ms
+Loading save slot metadata took 24 ms
+Loading persistent took 0 ms
+Running init code took 166 ms
+Loading analysis data took 18 ms
+Analyze and compile ATL took 3 ms
+Reloading save slot metadata took 3 ms
+Backing up script files to 'C:\\Users\\15469\\AppData\\Roaming/RenPy/backups\\Slam Dunk':
+Dump and make backups took 67 ms
+Cleaning cache took 1 ms
+Making clean stores took 0 ms
+Initial gc took 43 ms
+DPI scale factor: 1.000000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 3 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 27 ms
+Save screen analysis took 23 ms
+Save pyanalysis took 14 ms
+Save bytecode took 1 ms
